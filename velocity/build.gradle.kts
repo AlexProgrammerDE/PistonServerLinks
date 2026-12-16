@@ -7,7 +7,7 @@ dependencies {
     implementation(projects.pistonserverlinksShared)
     implementation("org.bstats:bstats-velocity:3.2.1")
 
-    compileOnly("com.velocitypowered:velocity-api:4.3.1")
+    compileOnly("com.velocitypowered:velocity-api:4.4.1")
     compileOnly("io.github.miniplaceholders:miniplaceholders-api:3.2.0")
 }
 
