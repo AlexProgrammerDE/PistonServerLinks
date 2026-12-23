@@ -7,8 +7,8 @@ dependencies {
     implementation(projects.pistonserverlinksShared)
     implementation("org.bstats:bstats-bukkit:3.2.1")
 
-    compileOnly("io.papermc.paper:paper-api:26.3.build.277-stable")
-    testImplementation("io.papermc.paper:paper-api:26.3.build.277-stable")
+    compileOnly("io.papermc.paper:paper-api:26.3.build.278-stable")
+    testImplementation("io.papermc.paper:paper-api:26.3.build.278-stable")
     compileOnly("me.clip:placeholderapi:2.12.3")
     compileOnly("io.github.miniplaceholders:miniplaceholders-api:3.2.0")
 }
